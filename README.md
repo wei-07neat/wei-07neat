@@ -137,10 +137,18 @@ Here are some of my academic and creative projects.
 
 <p align="center">
   <a href="https://github.com/wei-07neat">
-    <img src="https://github-readme-stats.vercel.app/api?username=wei-07neat&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="180" alt="GitHub Stats"/>
+    <img
+      src="https://github-stats-extended.vercel.app/api?username=wei-07neat&show_icons=true&theme=tokyonight&hide_border=true"
+      height="180"
+      alt="GitHub Statistics"
+    />
   </a>
-  <a href="https://github.com/wei-07neat">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=wei-07neat&layout=compact&theme=tokyonight&hide_border=true" height="180" alt="Top Languages"/>
+  <a href="https://github.com/wei-07neat?tab=repositories">
+    <img
+      src="https://github-stats-extended.vercel.app/api/top-langs/?username=wei-07neat&layout=compact&theme=tokyonight&hide_border=true"
+      height="180"
+      alt="Top Languages"
+    />
   </a>
 </p>
 
