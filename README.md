@@ -223,4 +223,13 @@ I'm always open to connecting with fellow students, developers, cybersecurity en
 
 ---
 
-\<p align="center">   \<i>"Learning today, securing tomorrow."\</i>   \<br/>\<br/>   ⭐ Thank you for visiting my profile!   \<br/>   \<b>© 2026 Ng Wei Bin | Neatgorilla\</b> \</p>
+
+---
+
+<p align="center">
+  *"Learning today, securing tomorrow."*
+
+  ⭐ Thank you for visiting my profile!
+
+  **© 2026 Ng Wei Bin | Neatgorilla**
+</p>
