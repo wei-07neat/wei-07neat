@@ -47,19 +47,30 @@ I'm passionate about technology, particularly cybersecurity, computer networking
 
 ---
 
+
 ## 🛠️ Technical Skills
 
 ### Programming Languages
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=cpp,python](https://skillicons.dev/icons?i=cpp,python)" alt="C++ and Python" />
-\</p>
+<p align="left">
+  <a href="https://isocpp.org/">
+    <img src="https://skillicons.dev/icons?i=cpp" alt="C++" height="50"/>
+  </a>
+  <a href="https://www.python.org/">
+    <img src="https://skillicons.dev/icons?i=python" alt="Python" height="50"/>
+  </a>
+</p>
 
 ### Tools & Development Environment
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=github,vscode](https://skillicons.dev/icons?i=github,vscode)" alt="GitHub and VS Code" />
-\</p>
+<p align="left">
+  <a href="https://github.com/">
+    <img src="https://skillicons.dev/icons?i=github" alt="GitHub" height="50"/>
+  </a>
+  <a href="https://code.visualstudio.com/">
+    <img src="https://skillicons.dev/icons?i=vscode" alt="Visual Studio Code" height="50"/>
+  </a>
+</p>
 
 ### Currently Developing
 
@@ -120,13 +131,34 @@ Here are some of my academic and creative projects.
 
 ---
 
+
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img height="180" src="[https://github-readme-stats.vercel.app/api?username=wei-07neat&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=wei-07neat\&show_icons=true\&theme=github_dark\&hide_border=true\&include_all_commits=true)" alt="GitHub Statistics" />   \<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=wei-07neat&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=wei-07neat\&layout=compact\&theme=github_dark\&hide_border=true)" alt="Most Used Programming Languages" /> \</p>
+<p align="center">
+  <a href="https://github.com/wei-07neat">
+    <img height="180"
+      src="https://github-readme-stats.vercel.app/api?username=wei-07neat&show_icons=true&theme=github_dark&hide_border=true"
+      alt="GitHub Statistics"/>
+  </a>
+
+  <a href="https://github.com/wei-07neat?tab=repositories">
+    <img height="180"
+      src="https://github-readme-stats.vercel.app/api/top-langs/?username=wei-07neat&layout=compact&theme=github_dark&hide_border=true"
+      alt="Most Used Programming Languages"/>
+  </a>
+</p>
 
 ### 📈 Contribution Activity
 
-\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=wei-07neat&theme=github-compact&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=wei-07neat\&theme=github-compact\&hide_border=true\&area=true)" width="100%" alt="GitHub Contribution Activity" /> \</p>
+<p align="center">
+  <a href="https://github.com/wei-07neat">
+    <img
+      src="https://github-readme-activity-graph.vercel.app/graph?username=wei-07neat&theme=github-compact&hide_border=true&area=true"
+      width="100%"
+      alt="GitHub Contribution Activity"/>
+  </a>
+</p>
+
 
 ---
 
@@ -149,21 +181,35 @@ Here are some of my academic and creative projects.
 
 ---
 
+
 ## 🤝 Let's Connect!
 
 I'm always open to connecting with fellow students, developers, cybersecurity enthusiasts, and technology professionals.
 
-\<p align="center">
-&#x20; \<a href="mailto\:wei-07\@graduate.utm.my">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/bryan-ng-b258b5445/](https://www.linkedin.com/in/bryan-ng-b258b5445/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect%20With%20Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect%20With%20Me-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/wei-07neat](https://github.com/wei-07neat)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="mailto:wei-07@graduate.utm.my">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+
+  <a href="https://www.linkedin.com/in/bryan-ng-b258b5445/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect%20With%20Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+
+  <a href="https://github.com/wei-07neat">
+    <img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <i>"Learning today, securing tomorrow."</i>
+  <br/><br/>
+  ⭐ Thank you for visiting my profile!
+  <br/>
+  <b>© 2026 Ng Wei Bin | Neatgorilla</b>
+</p>
+
 
 ---
 
