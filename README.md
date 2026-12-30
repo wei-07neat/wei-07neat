@@ -132,19 +132,15 @@ Here are some of my academic and creative projects.
 ---
 
 
+
 ## 📊 GitHub Statistics
 
 <p align="center">
   <a href="https://github.com/wei-07neat">
-    <img height="180"
-      src="https://github-readme-stats.vercel.app/api?username=wei-07neat&show_icons=true&theme=github_dark&hide_border=true"
-      alt="GitHub Statistics"/>
+    <img src="https://github-readme-stats.vercel.app/api?username=wei-07neat&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="180" alt="GitHub Stats"/>
   </a>
-
-  <a href="https://github.com/wei-07neat?tab=repositories">
-    <img height="180"
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=wei-07neat&layout=compact&theme=github_dark&hide_border=true"
-      alt="Most Used Programming Languages"/>
+  <a href="https://github.com/wei-07neat">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=wei-07neat&layout=compact&theme=tokyonight&hide_border=true" height="180" alt="Top Languages"/>
   </a>
 </p>
 
@@ -152,12 +148,18 @@ Here are some of my academic and creative projects.
 
 <p align="center">
   <a href="https://github.com/wei-07neat">
-    <img
-      src="https://github-readme-activity-graph.vercel.app/graph?username=wei-07neat&theme=github-compact&hide_border=true&area=true"
-      width="100%"
-      alt="GitHub Contribution Activity"/>
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=wei-07neat&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution Graph"/>
   </a>
 </p>
+
+### 🔥 Contribution Streak
+
+<p align="center">
+  <a href="https://github.com/wei-07neat">
+    <img src="https://streak-stats.demolab.com?user=wei-07neat&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+  </a>
+</p>
+
 
 
 ---
