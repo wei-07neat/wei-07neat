@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="./assets/github-banner.png"
+       width="100%"
+       alt="Neatgorilla Cybersecurity Banner"/>
+</p>
 # 👋 Hi, I'm Ng Wei Bin (Neatgorilla)
 
 ### 🎓 Computer Network & Security Student | Aspiring Cybersecurity Professional
