@@ -1,4 +1,8 @@
-![Neatgorilla Cybersecurity Banner](./assets/github-banner.png)
+<p align="center">
+  <img src="./assets/GitHub-banner.png"
+       width="100%"
+       alt="Neatgorilla Cybersecurity Banner"/>
+</p>
 
 # 👋 Hi, I'm Ng Wei Bin (Neatgorilla)
 
