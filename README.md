@@ -1,14 +1,33 @@
+
+<p align="center">
   <img src="./assets/github-banner.png"
        width="100%"
-       alt="Neatgorilla Cybersecurity Banner"/>
+       alt="Neatgorilla Cybersecurity Banner">
+<p>
+
 
 # 👋 Hi, I'm Ng Wei Bin (Neatgorilla)
 
 ### 🎓 Computer Network & Security Student | Aspiring Cybersecurity Professional
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Computer+Network+%26+Security+Student;Exploring+Cybersecurity+%26+Networking;Learning+Today%2C+Securing+Tomorrow](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&duration=3000\&pause=1000\&color=58A6FF\&center=true\&vCenter=true\&width=650\&lines=Welcome+to+my+GitHub+Profile!;Computer+Network+%26+Security+Student;Exploring+Cybersecurity+%26+Networking;Learning+Today%2C+Securing+Tomorrow)." alt="Typing SVG" /> \</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Location-Malaysia-0A66C2?style=for-the-badge&logo=googlemaps&logoColor=white](https://img.shields.io/badge/Location-Malaysia-0A66C2?style=for-the-badge\&logo=googlemaps\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/University-UTM-00529B?style=for-the-badge](https://img.shields.io/badge/University-UTM-00529B?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Focus-Cybersecurity-00C853?style=for-the-badge&logo=hackthebox&logoColor=white](https://img.shields.io/badge/Focus-Cybersecurity-00C853?style=for-the-badge\&logo=hackthebox\&logoColor=white)" /> \</p>
+<p align="center">
+  <a href="https://github.com/wei-07neat">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Computer+Network+%26+Security+Student;Exploring+Cybersecurity+%26+Networking;Learning+Today%2C+Securing+Tomorrow." alt="Typing SVG"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://www.google.com/maps/place/Malaysia/">
+    <img src="https://img.shields.io/badge/Location-Malaysia-0A66C2?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Malaysia"/>
+  </a>
+  <a href="https://www.utm.my/">
+    <img src="https://img.shields.io/badge/University-UTM-00529B?style=for-the-badge" alt="UTM"/>
+  </a>
+  <a href="https://www.cisa.gov/">
+    <img src="https://img.shields.io/badge/Focus-Cybersecurity-00C853?style=for-the-badge" alt="Cybersecurity"/>
+  </a>
+</p>
 
 ---
 
